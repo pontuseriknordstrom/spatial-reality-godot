@@ -1,0 +1,3 @@
+## Contributing rules
+Write about our git conventions for issues, PRs, commit messages.
+What type of git features do we want to use, etc...
