@@ -1,0 +1,31 @@
+name: Bug
+description: Something isn't working
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the game
+        2. ...
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected behaviour
+  - type: dropdown
+    attributes:
+      label: Where does it happen?
+      multiple: true
+      options:
+        - Desktop (Linux)
+        - Desktop (Windows)
+        - Spatial Reality Display
+  - type: textarea
+    attributes:
+      label: Screenshots / logs

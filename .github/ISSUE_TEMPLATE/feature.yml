@@ -1,0 +1,21 @@
+name: Feature
+description: New functionality
+labels: [feature]
+body:
+  - type: textarea
+    attributes:
+      label: Description
+      description: What should be added, and why?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Acceptance criteria
+      description: How do we know it's done?
+      placeholder: |
+        - [ ] ...
+  - type: checkboxes
+    attributes:
+      label: Display
+      options:
+        - label: Affects the 3D experience (camera, scale, depth, UI placement) → add `needs-display`

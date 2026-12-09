@@ -1,0 +1,14 @@
+name: Task
+description: General work that isn't a feature or bug
+labels: [task]
+body:
+  - type: textarea
+    attributes:
+      label: What needs to be done?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Done when
+      placeholder: |
+        - [ ] ...
